@@ -10,4 +10,4 @@ A matcher is used to tell the lexer how to build lexemes like numbers, strings, 
 ## IgnoreMatcher
 An ignore matcher tells the lexer to ignore charackters. If you have a language that don't rely on whitespaces you can ignore them or you can use an ignore matcher to allow comments in the code.
 
-The parser is glued by all of the above components.
+The parser is glued by all of the above components and it has some helper methods to make it easier to glue them together.
