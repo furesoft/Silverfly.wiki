@@ -50,3 +50,11 @@ The Helper methods `Operator`, `StmtBuilder` and `ExprBuilder` are used to direc
 **
 You can also save tokens to your ast node in dynamic parselets by giving the keyword a name with the `keyword` method.
 **
+
+The `Operator` helper scans your order of elements and then register the right operator kind.
+
+Sample:
+- `Operator("!" + expr());` registers a prefix operator
+- `Operator(expr() + "++");` registers a postfix operator
+
+Currently the Operator helper method cannot register binary operators. But it is planned in future versions.
