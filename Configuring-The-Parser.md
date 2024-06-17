@@ -47,9 +47,9 @@ protected override void InitParselets()
 The sample above uses several different helper methods. A `Block` parses a list of expressions.
 The Helper methods `Operator`, `StmtBuilder` and `ExprBuilder` are used to directly express the syntax of your component without the need of implementing a hole class. If your ast node has only the standard empty construcktor the syntax elements have to be named like your properties to initialize those. If you have a custom constructor the syntax elements don't have to be named and the constructor will be called with all parsed syntax elements.
 
-**
+***
 You can also save tokens to your ast node in dynamic parselets by giving the keyword a name with the `keyword` method.
-**
+***
 
 The `Operator` helper scans your order of elements and then register the right operator kind.
 
