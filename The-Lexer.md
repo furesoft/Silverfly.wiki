@@ -1,0 +1,1 @@
+The lexer has the responsibility to split your code in to reasonable tokens. This framework has an extensible lexer that can be configured easily.
