@@ -9,7 +9,7 @@ dotnet add package Furesoft.PrattParser
 # Preparation
 1. Create a new class that holds all your components and inherit from Furesoft.PrattParser.Parser
 2. Implement the necessary methods (InitLexer, InitParselets)
-3. Init the Lexer
+3. Init the [Lexer](https://github.com/furesoft/Furesoft.PrattParser/wiki/The-Lexer)
 4. Add your parselets
 5. Done
 
