@@ -67,5 +67,5 @@ public class BooleanMatcher(bool ignoreCasing = false) : IMatcher
 To ignore comments you can use one of the predefined IgnoreMatchers. The `MultiLineCommentIgnoreMatcher` can ignore characters in multible lines and the `SingleLineCommentIgnoreMatcher` ignores comments for a single line. The SingleLineCommentIgnoreMatcher is a special configured MultilineCommentIgnoreMatcher that matches only until the line end.
 
 ### Building your own custom IgnoreMatcher
-An IgnoreMatcher is responsible for advancing the cursor in the lexer based on certain conditions. You can build your own by implementing the IIgnoreMatcher interface.
+An IgnoreMatcher is responsible for advancing the cursor in the lexer based on certain conditions. You can build your own by implementing the `IIgnoreMatcher` interface.
 
