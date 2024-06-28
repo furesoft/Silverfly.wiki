@@ -35,7 +35,7 @@ There is also a non returning variant of the visitor interface.
 
 To print the tree you can use the PrintVisitor which builds a string.
 
-## Rewwriting the tree
+## Rewriting the tree
 
 To make it more comfortable to rewrite certain parts of the tree you can implement a visitor that implements the Rewriter class. The rewriter has implemented methods for all standard node types which you can override. 
 
