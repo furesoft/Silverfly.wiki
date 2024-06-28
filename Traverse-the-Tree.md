@@ -1,6 +1,8 @@
 ## Introduction
 The Visitor Pattern is a design pattern that allows operations to be performed on a set of objects without changing the classes of the objects. It enables adding new operations to existing object structures without modifying the structures themselves. This pattern typically involves two hierarchies: one for the objects being visited (elements) and one for the visitors, which define the operations to be performed on the elements.
 
+The tree is immutable. If you want to change parts of the tree you can use a rewriting visitor explained below.
+
 ## The Visitor
 The following C# code demonstrates an implementation of the Visitor Pattern using a generic interface IVisitor<TReturn> that returns a value of type TReturn.
 
