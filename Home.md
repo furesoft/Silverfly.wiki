@@ -27,4 +27,4 @@ dotnet add package Furesoft.PrattParser
 4. Add your [parselets](https://github.com/furesoft/Furesoft.PrattParser/wiki/Configuring-The-Parser)
 5. Done
 
-You can find an example that uses all approaches [here](https://github.com/furesoft/Furesoft.PrattParser/blob/main/Source/TestProject/TestParser.cs)
+You can find an example that uses all approaches [here](https://github.com/furesoft/Furesoft.PrattParser/tree/main/Source/Sample)
