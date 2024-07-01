@@ -1,4 +1,4 @@
-Furesoft.Pratt Parser is a framework to build parsers with ease. It has reusable components that can be sticked together to build new parsers.
+Silverfly is a framework to build parsers with ease. It has reusable components that can be sticked together to build new parsers.
 
 # Definitions:
 ## Parselet
