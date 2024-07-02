@@ -33,7 +33,7 @@ The method Visit(BlockNode block) is a concrete implementation within the interf
 
 There is also a non returning variant of the visitor interface.
 
-To print the tree you can use the PrintVisitor which builds a string.
+To print the tree you can use the `PrintVisitor` which builds a string.
 
 ## Rewriting the tree
 
