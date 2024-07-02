@@ -4,7 +4,7 @@ The Visitor Pattern is a design pattern that allows operations to be performed o
 The tree is immutable. If you want to change parts of the tree you can use a rewriting visitor explained below.
 
 ## The Visitor
-The following C# code demonstrates an implementation of the Visitor Pattern using an abstract class `NodeVisitor<TReturn>` that returns a value of type TReturn.
+The following C# code demonstrates an implementation of the Visitor Pattern using an abstract class `NodeVisitor<TReturn>` that returns a value of type TReturn. If you want to have control how you visitor is called you can override the `Visit` method. An example can be found in the sample project.
 
 ```csharp
 public class PrintVisitor : NodeVisitor<string>
