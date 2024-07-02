@@ -4,34 +4,26 @@ The Visitor Pattern is a design pattern that allows operations to be performed o
 The tree is immutable. If you want to change parts of the tree you can use a rewriting visitor explained below.
 
 ## The Visitor
-The following C# code demonstrates an implementation of the Visitor Pattern using a generic interface IVisitor<TReturn> that returns a value of type TReturn.
+The following C# code demonstrates an implementation of the Visitor Pattern using an abstract class `NodeVisitor<TReturn>` that returns a value of type TReturn.
 
 ```csharp
-public interface IVisitor<out TReturn>
+public class PrintVisitor : NodeVisitor<string>
 {
-    TReturn Visit(AstNode node);
-
-    IEnumerable<TReturn> Visit(BlockNode block)
+    public PrintVisitor()
     {
-        var result = new List<TReturn>();
+        For<GroupNode>(Visit);
+    }
 
-        foreach (var child in block.Children)
-        {
-            result.Add(Visit(child));
-        }
-
-        return result;
+    private string Visit(GroupNode group)
+    {
+        return $"({Visit(group.Expr)})";
     }
 }
 ```
 
-### Interface IVisitor<TReturn>
-The IVisitor<TReturn> interface defines the signatures of the visit methods that will be implemented by concrete visitor classes. The method Visit(AstNode node) is an abstract method that will be implemented by concrete visitors to perform operations on AstNode objects.
+Every node you want to visit has to be registered in the visitor.
 
-### Method Visit(BlockNode block)
-The method Visit(BlockNode block) is a concrete implementation within the interface that returns a list of results for the BlockNode's children. It iterates through all children of a BlockNode and recursively calls the Visit(AstNode node) method on each child. The results are collected in a list and returned as an IEnumerable<TReturn>.
-
-There is also a non returning variant of the visitor interface.
+There is also a non returning variant of the nodevisitor class.
 
 To print the tree you can use the `PrintVisitor` which builds a string.
 
