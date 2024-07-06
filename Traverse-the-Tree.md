@@ -27,6 +27,8 @@ There is also a non returning variant of the nodevisitor class.
 
 To print the tree you can use the `PrintVisitor` which builds a string.
 
+A `TaggedNodeVisitor` can be used to give the visit method additional context information. A good example is the Evaluationvisitor
+
 ## Rewriting the tree
 
 To make it more comfortable to rewrite certain parts of the tree you can implement a visitor that implements the Rewriter class. The rewriter has implemented methods for all standard node types which you can override. 
