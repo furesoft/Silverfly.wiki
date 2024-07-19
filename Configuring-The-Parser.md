@@ -6,6 +6,8 @@ You can use predefined parselets to parse prefix/postfix, binary and ternary ope
 
 To attach parselets to your parser you can use helper methods.
 
+If a parselt is already registered it will replaced by the new parselet.
+
 ```csharp
 protected override void InitParselets()
     {
