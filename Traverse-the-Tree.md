@@ -22,6 +22,7 @@ public class PrintVisitor : NodeVisitor<string>
 ```
 
 Every node you want to visit has to be registered in the visitor.
+The registration of visitor methods can be automated by adding the `Silverfly.Generator` package and add the `Visitor`-Attribute to the Visitor-Class
 
 There is also a non returning variant of the nodevisitor class.
 
