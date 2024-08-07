@@ -9,28 +9,28 @@ To attach parselets to your parser you can use helper methods.
 If a parselt is already registered it will replaced by the new parselet.
 
 ```csharp
-protected override void InitParselets()
+protected override void InitParser(ParserDefinition parserDefinition)
     {
-        Register(PredefinedSymbols.Name, new NameParselet());
+        parserDefinition.Register(PredefinedSymbols.Name, new NameParselet());
 
-        Register("(", new CallParselet(BindingPowers.Get("Call").Id));
+        parserDefinition.Register("(", new CallParselet(BindingPowers.Get("Call").Id));
 
-        Ternary("?", ":", "Conditional");
+        parserDefinition.Ternary("?", ":", "Conditional");
 
-        AddArithmeticOperators();
-        AddBitOperators();
-        AddLogicalOperators();
-        AddCommonLiterals();
-        AddCommonAssignmentOperators();
+        parserDefinition.AddArithmeticOperators();
+        parserDefinition.AddBitOperators();
+        parserDefinition.AddLogicalOperators();
+        parserDefinition.AddCommonLiterals();
+        parserDefinition.AddCommonAssignmentOperators();
 
-        Prefix("not");
-        Postfix("!");
+        parserDefinition.Prefix("not");
+        parserDefinition.Postfix("!");
 
-        InfixRight("^", "Exponent");
+        parserDefinition.InfixRight("^", "Exponent");
 
-        InfixLeft("->", "Product");
+        parserDefinition.InfixLeft("->", "Product");
 
-        Block(PredefinedSymbols.SOF, PredefinedSymbols.EOF,
+        parserDefinition.Block(PredefinedSymbols.SOF, PredefinedSymbols.EOF,
             seperator: PredefinedSymbols.Semicolon);
     }
 ```
