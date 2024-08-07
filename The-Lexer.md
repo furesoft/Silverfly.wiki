@@ -3,7 +3,7 @@ The lexer is responsible for splitting your code into meaningful tokens. This fr
 You can initialize the lexer by overriding the InitLexer method:
 
 ```csharp
-protected override void InitLexer(Lexer lexer)
+protected override void InitLexer(LexerConfig lexer)
     {
         lexer.IgnoreWhitespace();
         lexer.Ignore("\r", "\r\n");
