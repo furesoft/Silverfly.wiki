@@ -41,6 +41,6 @@ The sample above uses several different helper methods. A `Block` parses a list 
 
 When your parser is composed together you can use it to parse strings by calling the static Parse method with your defined parser class.
 
-`Parser.Parse<TestParser>(input)`
+`new TestParser().Parse(input)`
 
 you can optionally give a filename and which kind of node is parsed at top level: expressions or statements
